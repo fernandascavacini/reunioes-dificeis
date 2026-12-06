@@ -476,7 +476,7 @@
       dados.append('fields[email]', email.value.trim());
       dados.append('fields[cargo]', cargo.value.trim());
       var parametros = new URLSearchParams(location.search);
-      var origem = (parametros.get('o') || parametros.get('origem') || 'direto').trim().toLowerCase().slice(0, 40);
+      var origem = (parametros.get('origem') || parametros.get('o') || 'direto').trim().toLowerCase().slice(0, 40); // origem é o padrão desde 12/12; o fica só para link antigo, até 31/03
       dados.append('fields[origem]', origem);
       dados.append('ml-submit', '1');
       dados.append('anticsrf', 'true');

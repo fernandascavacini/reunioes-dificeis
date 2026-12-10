@@ -106,6 +106,15 @@
   .ok p.corpo{font-size:1rem;max-width:38ch}
   .claro .ok p.corpo{color:#41495B}
   .escuro .ok p.corpo{color:var(--body-dark)}
+  .baixar{margin-top:22px;display:inline-flex;align-items:center;gap:14px;padding:17px 24px;
+    border-radius:8px 0 8px 0;font-family:var(--text);font-size:.78rem;font-weight:700;
+    letter-spacing:.18em;text-transform:uppercase;text-decoration:none;transition:background .18s}
+  .claro .baixar{background:var(--navy);color:#fff}
+  .claro .baixar:hover{background:#2D3752}
+  .claro .baixar .risco{background:var(--taupe)}
+  .escuro .baixar{background:var(--taupe);color:var(--navy)}
+  .escuro .baixar:hover{background:#D9CFC8}
+  .escuro .baixar .risco{background:var(--navy)}
   .ok .socorro{margin-top:26px;padding-top:22px;font-size:.86rem;line-height:1.55}
   .claro .ok .socorro{border-top:1px solid rgba(28,35,51,.16);color:#5A6376}
   .escuro .ok .socorro{border-top:1px solid rgba(196,183,174,.24);color:var(--foot)}
@@ -241,27 +250,27 @@
         </label>
         <p class="erro" hidden></p>
         <button type="submit">Quero o e-book <span class="risco" aria-hidden="true"></span></button>
-        <p class="nota">Livro eletrônico de 36 páginas, com ISBN. Gratuito. Você confirma o cadastro
-        em um clique e ele chega em seguida.</p>
+        <p class="nota">Livro eletrônico de 36 páginas, com ISBN. Gratuito. Você baixa na hora,
+        logo depois do cadastro.</p>
       </form>
       <div class="ok" hidden>
         <span class="icone" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
                stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2.5" y="4.5" width="19" height="15" rx="1.5"></rect>
-            <path d="M3 6.5l9 6.5 9-6.5"></path>
+            <path d="M12 3.5v11"></path>
+            <path d="M7.5 10l4.5 4.5 4.5-4.5"></path>
+            <path d="M4 19.5h16"></path>
           </svg>
         </span>
-        <p class="titulo">Falta um clique.</p>
-        <p class="corpo">Enviei um e-mail para confirmar que o endereço é seu. Abra, clique no
-        botão, e o livro chega em seguida.</p>
+        <p class="titulo">O seu e-book está aqui.</p>
+        <p class="corpo">Pode baixar agora. São 36 páginas para ler com calma.</p>
+        <a class="baixar" href="/ebook-reunioes-dificeis.pdf" target="_blank" rel="noopener">Baixar o e-book <span class="risco" aria-hidden="true"></span></a>
         <div class="socorro">
-          <p class="rotulo">Não chegou?</p>
-          <p>Procure por <strong>Falta um clique para o e-book chegar</strong>, enviado por
+          <p class="rotulo">Um passo a mais, se quiser</p>
+          <p>Enviei também um e-mail para confirmar o seu endereço. Com um clique nele, você recebe
+          os próximos textos sobre reuniões e liderança. Sem a confirmação, você fica só com o e-book.</p>
+          <p>Procure por <strong>Confirme para receber os próximos textos</strong>, enviado por
           <strong>fe@fernandascavacini.com.br</strong>. Olhe no spam e nas promoções.</p>
-          <p>Se mesmo assim não aparecer,
-          <a href="mailto:fe@fernandascavacini.com.br?subject=N%C3%A3o%20recebi%20o%20e-book%20Como%20liderar%20reuni%C3%B5es%20dif%C3%ADceis">me
-          escreva</a> que eu envio na mão.</p>
         </div>
       </div>
     </div>
@@ -404,20 +413,20 @@
         <span class="icone" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
                stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2.5" y="4.5" width="19" height="15" rx="1.5"></rect>
-            <path d="M3 6.5l9 6.5 9-6.5"></path>
+            <path d="M12 3.5v11"></path>
+            <path d="M7.5 10l4.5 4.5 4.5-4.5"></path>
+            <path d="M4 19.5h16"></path>
           </svg>
         </span>
-        <p class="titulo">Falta um clique.</p>
-        <p class="corpo">Enviei um e-mail para confirmar que o endereço é seu. Abra, clique no
-        botão, e o livro chega em seguida.</p>
+        <p class="titulo">O seu e-book está aqui.</p>
+        <p class="corpo">Pode baixar agora. São 36 páginas para ler com calma.</p>
+        <a class="baixar" href="/ebook-reunioes-dificeis.pdf" target="_blank" rel="noopener">Baixar o e-book <span class="risco" aria-hidden="true"></span></a>
         <div class="socorro">
-          <p class="rotulo">Não chegou?</p>
-          <p>Procure por <strong>Falta um clique para o e-book chegar</strong>, enviado por
+          <p class="rotulo">Um passo a mais, se quiser</p>
+          <p>Enviei também um e-mail para confirmar o seu endereço. Com um clique nele, você recebe
+          os próximos textos sobre reuniões e liderança. Sem a confirmação, você fica só com o e-book.</p>
+          <p>Procure por <strong>Confirme para receber os próximos textos</strong>, enviado por
           <strong>fe@fernandascavacini.com.br</strong>. Olhe no spam e nas promoções.</p>
-          <p>Se mesmo assim não aparecer,
-          <a href="mailto:fe@fernandascavacini.com.br?subject=N%C3%A3o%20recebi%20o%20e-book%20Como%20liderar%20reuni%C3%B5es%20dif%C3%ADceis">me
-          escreva</a> que eu envio na mão.</p>
         </div>
       </div>
     </div>
